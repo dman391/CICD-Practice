@@ -28,3 +28,6 @@ def multiply(a: float, b: float):
 @app.get("/version")
 def version():
     return {"version": VERSION}
+
+
+#test
