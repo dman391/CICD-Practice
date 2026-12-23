@@ -2,7 +2,7 @@ from fastapi import FastAPI
 
 app = FastAPI()
 
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 
 
 @app.get("/")
@@ -30,5 +30,4 @@ def version():
     return {"version": VERSION}
 
 
-#this is a test ssss
 
