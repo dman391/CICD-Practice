@@ -32,5 +32,3 @@ def version():
 
 #this is a test ssss
 
-def test()
-    pass
