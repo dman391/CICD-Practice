@@ -30,4 +30,7 @@ def version():
     return {"version": VERSION}
 
 
-#test
+#this is a test ssss
+
+def test()
+    pass
